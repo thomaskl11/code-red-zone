@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-11-29T19:03:46.702969+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Pulling back on that swap \u2014 Bowers' 0.0 week projection alongside a QUESTIONABLE tag is concerning, but he's unlocked, still in the TE slot, and his season average of 12.48 and ESPN TE2 rank mean he's the right starter if he suits up; benching an elite proven producer for Waller (4.5 projection, 6.05 avg) would be trading a probable upside for a confirmed mediocre floor. Darren Waller just changed to ACTIVE status, which triggered the check, but his 4.5 projection and 6.05 avg don't beat Bowers' ceiling \u2014 no swap. Everything else that's moveable is either locked, clearly inferior, or already correctly slotted.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-11-28T03:39:08.873558+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
