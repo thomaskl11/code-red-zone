@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-11-30T01:43:58.489005+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Every player who could move (Darren Waller) is either outclassed or already locked \u2014 Brock Bowers went OUT but is locked (game already started), so there's nothing actionable there even though it's painful. Mack Hollins is QUESTIONABLE but also locked. Waller is the only unlocked bench player, projecting 4.5 points at TE into the slot Bowers vacated, but that slot is also locked now. No valid, unlocked swap exists: every starter with a problem (Bowers OUT, Hollins QUESTIONABLE) is already locked, and the one movable bench player (Waller) has no open starting slot he can fill. No changes recommended \u2014 the math just doesn't have anywhere to go this late in the week.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-11-29T22:12:31.065782+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
