@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-01T10:28:17.999121+00:00",
+    "kind": "lineup",
+    "headline": "Start T.J. Hockenson over Brock Bowers",
+    "reasoning": "Brock Bowers on bye is a mandatory swap, and T.J. Hockenson is the only bench TE eligible to fill that slot \u2014 no arbitrage needed, this one's just required. On Deebo Samuel Sr. (the only status change flagged): he's QUESTIONABLE but still projecting 8.84 with a strong 10.36 season average, and no bench WR comes close to that combination \u2014 Mack Hollins is also QUESTIONABLE with a weaker profile all around, so Deebo stays. Saquon Barkley is similarly QUESTIONABLE but projects 11.81 with real production history behind him, while bench RB options (Rodriguez Jr. at 5.67, avg 6.98) don't clear that bar; keep Barkley in and monitor closer to his 1:05 PM PT kickoff.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [
+        "Brock Bowers"
+      ],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-11-30T04:24:05.540923+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
