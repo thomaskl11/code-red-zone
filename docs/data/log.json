@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-02T07:41:49.283684+00:00",
+    "kind": "waiver",
+    "headline": "Added Cam Ward, moved Lamar Jackson to IR",
+    "reasoning": "Lamar Jackson is on INJURY_RESERVE with zero projected points, sitting in a bench spot we can reclaim by moving him to the open IR slot \u2014 no drop needed. That frees a roster spot, and the obvious fill is a real position of need: QB depth. Jayden Daniels is locked in as the starter (17.57 avg, home turf favorite, protected), but with Lamar gone the bench has zero QB cover. Cam Ward leads available QBs on actual production \u2014 160.3 season points, 14.57 avg per game, ranked QB16 \u2014 and while his arbitrage_gap (36.5) trails the top two, he's the only one whose season-long numbers hold up as genuine insurance rather than a fluke projection. The free IR move makes this a pure add with no roster cost.",
+    "meta": {
+      "rule_applied": "arbitrage_gap"
+    }
+  },
+  {
     "timestamp": "2026-12-01T10:28:17.999121+00:00",
     "kind": "lineup",
     "headline": "Start T.J. Hockenson over Brock Bowers",
