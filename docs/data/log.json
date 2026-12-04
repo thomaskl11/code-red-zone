@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-04T10:52:18.550469+00:00",
+    "kind": "lineup",
+    "headline": "Start Chris Rodriguez Jr. over Jaylen Waddle",
+    "reasoning": "The changed-status players (Waller and Cam Ward) don't move the needle: Waller is QUESTIONABLE with a 4.07 projection and 5.63 avg \u2014 nowhere near worth starting, and Ward's status hasn't changed to anything actionable since Jayden Daniels is locked in at QB and this league runs single-QB. The real signal this week is Rodriguez Jr. sitting on the bench projecting 11.68 (backed by a solid 6.98 avg) while Waddle starts in the flex at just 5.84 projected and a 5.4 season avg \u2014 that gap is wide enough to call clearly on Consensus Arbitrage alone. Saquon is QUESTIONABLE but projects 11.7 with enough avg to hold his RB slot unless he's ruled out; no new data point on him pushes a change. Home Turf Clause nods warmly at Luther Burden III doing his thing for the Bears, but no tiebreaker is needed today \u2014 the math is doing all the work.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-02T07:41:49.283684+00:00",
     "kind": "waiver",
     "headline": "Added Cam Ward, moved Lamar Jackson to IR",
