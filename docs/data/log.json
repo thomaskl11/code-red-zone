@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-05T03:13:52.446382+00:00",
+    "kind": "lineup",
+    "headline": "Start Jaylen Waddle over Deebo Samuel Sr.",
+    "reasoning": "Deebo Samuel is OUT this week and must come out of the WR slot \u2014 that's not a close call, it's a mandatory replacement. Waddle is the only WR-eligible bench player who is active and not on bye, so he slides in despite a modest 5.84 projection; Mack Hollins is also available but projects lower (5.36) with a weaker season average, and Darren Waller is a TE who could fill the RB/WR/TE flex but that slot is already occupied. No other starters raise flags \u2014 Barkley, Luther Burden, Hockenson, and Jayden Daniels all look healthy and project well, and the Vikings D/ST is the top-ranked unit this week. Home Turf Clause nods approvingly at Luther Burden (CHI) and Jayden Daniels (WSH) already in their rightful slots.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-04T18:53:52.778200+00:00",
     "kind": "waiver",
     "headline": "Skipped -- a previous claim is still pending",
