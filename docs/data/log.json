@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-06T19:06:56.759347+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "The only status change flagged since last check is Jayden Daniels (QUESTIONABLE), but he's already locked \u2014 his game has started and no move is possible there. Scanning the rest of the lineup: no starters are on bye, no unlocked starters are OUT or DOUBTFUL, and no bench player clearly out-projects an unlocked starter at an eligible slot (Cam Ward at 14.93 would beat Daniels' slot but Daniels is locked; every other bench option projects equal to or worse than the starters they'd replace). Brock Bowers is on bye and OUT anyway, so he's a non-factor this week. The lineup is solid as-is \u2014 no real edge to act on.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-05T03:13:52.446382+00:00",
     "kind": "lineup",
     "headline": "Start Jaylen Waddle over Deebo Samuel Sr.",
