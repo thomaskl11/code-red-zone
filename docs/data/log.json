@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-08T21:50:25.828082+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "Scanning the roster for genuine need: QB is covered (Jayden Daniels starting, Cam Ward as a solid backup with 186 season points, and Lamar already in the IR slot), RB has Barkley, Mason, and Rodriguez, WR has Burden and Waddle starting with Deebo and Hollins on the bench, TE has Hockenson starting with Bowers in reserve, K and D/ST are set. The top free-agent arbitrage gaps are all QBs (Fernando Mendoza, Geno Smith, etc.), but this is a single-QB league with a healthy starter and a legitimate backup already rostered \u2014 that big gap number is a mirage, not a need. The best non-QB available are uninspiring: Mike Washington Jr. averages 3.62 points a game, Emanuel Wilson (8.78 avg, most interesting RB) has an arbitrage gap of only 1.0, and the waiver RBs don't clearly upgrade over Rodriguez or Mason. No position is thin enough to justify burning priority on marginal talent \u2014 the bench is functional, there are no bye-week emergencies, and the IR slot is already occupied by Lamar. Rule: none fired, sitting tight.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-08T07:27:53.613589+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
