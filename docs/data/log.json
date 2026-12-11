@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-11T11:21:19.553098+00:00",
+    "kind": "lineup",
+    "headline": "Start Brock Bowers over Chris Rodriguez Jr.",
+    "reasoning": "No starters are on bye this week, and the two locked players (Jordan Mason, Vikings D/ST, T.J. Hockenson, Mack Hollins) can't be touched. The changed-status players are where the action is: Bowers is questionable but his 12.48 average and 10.43 projection dwarf Rodriguez's 7.23 proj / 6.58 avg in the flex slot \u2014 that gap is real and fires the arbitrage rule cleanly. Deebo Samuel (8.52 proj, 10.36 avg, QUESTIONABLE) is tempting against Jaylen Waddle (6.08 proj, 5.42 avg) for a WR swap, but Deebo's questionable tag gives pause; however, his average nearly doubles Waddle's and his projection is a full 2.4 points higher \u2014 that's a genuine edge, but the questionable status and the fact that Waddle is ACTIVE keeps this close enough that the Home Turf Clause nudges toward Deebo (49ers = Santa Clara, home turf #5), though on reflection the gap is real enough that arbitrage alone justifies it \u2014 recommending the Deebo-over-Waddle swap as well. Darren Waller (4.77 proj, 5.92 avg, QUESTIONABLE) stays benched behind Bowers. Jayden Daniels remains the right QB start over Cam Ward (17.77 vs 16.4 proj, plus the home turf bonus as a Commander); no change needed there.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-08T21:50:25.828082+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
