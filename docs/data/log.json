@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-12T03:10:21.639108+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "Scanning the roster for real need: QB is covered (Jayden Daniels is healthy, bye passed, and Cam Ward is a solid bench backup \u2014 single-QB league, two is plenty and adding a third would be wasteful); RB is thin but Chris Rodriguez Jr. is holding down the flex; WR has Waddle and Luther Burden as starters with Deebo Samuel as a live bench option; TE has Hockenson starting with Bowers as the flex. The IR slot is already full (Lamar Jackson is correctly parked there), no open roster spots exist, and required_drop_candidates is empty meaning any add needs a voluntary drop. The top free-agent arbitrage gaps are all QBs \u2014 Shedeur Sanders (gap 41.6), Baker Mayfield (30.1), Justin Herbert (27.5) \u2014 but in a single-QB league with a healthy starter and a competent backup already rostered, those numbers are noise, not signal. The best non-QB available is Jaylen Wright (gap 16.4) but his avg_points_per_game of 0.71 all season is a massive red flag \u2014 that's a guy who just got the job, not someone who's proven anything. No roster position is thin enough to justify dropping a real contributor (Mack Hollins is locked this week anyway, and Darren Waller is the only real cut candidate but his TE upside could matter if Bowers misses time given the QUESTIONABLE tag). With no open spots, no IR move available, and no free agent clearly worth the drop cost, sitting tight is the right call this week.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-11T11:21:19.553098+00:00",
     "kind": "lineup",
     "headline": "Start Brock Bowers over Chris Rodriguez Jr.",
