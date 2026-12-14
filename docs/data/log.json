@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-14T02:23:15.111753+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Every player flagged as changed is locked \u2014 Brock Bowers (still active, still starting, projecting 10.43 against his 11.7 avg, no issue), Darren Waller (OUT but benched and locked, nothing to do), and Deebo Samuel Sr. (active, benched, and locked \u2014 can't move him even if we wanted to). No starters are on bye this week, and every remaining movable player either projects below their starting competition or holds a slot with no better unlocked alternative. Chris Rodriguez Jr. projects 0.0 (likely a data gap, not a bye) with a 6.58 avg \u2014 not enough to displace anyone. The only unlocked players are Boswell (K) and Rodriguez, and neither represents a real edge over their slot. Nothing to change, and the consensus arbitrage engine has no meaningful gap to act on with locked players dominating the board.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-12T11:38:07.379052+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",

@@ -1,6 +1,6 @@
 {
   "Saquon Barkley": "ACTIVE",
-  "Brock Bowers": "QUESTIONABLE",
+  "Brock Bowers": "ACTIVE",
   "Lamar Jackson": "INJURY_RESERVE",
   "Jaylen Waddle": "ACTIVE",
   "Luther Burden III": "ACTIVE",
@@ -10,8 +10,8 @@
   "Chris Boswell": "ACTIVE",
   "Chris Rodriguez Jr.": "ACTIVE",
   "Mack Hollins": "ACTIVE",
-  "Darren Waller": "QUESTIONABLE",
-  "Deebo Samuel Sr.": "QUESTIONABLE",
+  "Darren Waller": "OUT",
+  "Deebo Samuel Sr.": "ACTIVE",
   "T.J. Hockenson": "ACTIVE",
   "Cam Ward": "ACTIVE"
 }
