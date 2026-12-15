@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-15T15:57:12.491746+00:00",
+    "kind": "lineup",
+    "headline": "Start Deebo Samuel Sr. over Jaylen Waddle",
+    "reasoning": "Two changed statuses to check: Deebo Samuel (QUESTIONABLE, 49ers) projects 10.23 with a 10.12 season avg \u2014 that's a proven producer, and the 4.2-point edge over Waddle (6.03 projected, 5.44 avg) is a real arbitrage gap worth acting on despite the injury tag. Darren Waller (QUESTIONABLE, bench TE) projects only 4.53 with a 5.92 avg \u2014 not enough to unseat Hockenson (6.32 projected, 6.77 avg), so no move there. Deebo's kickoff is 2026-12-18T01:15:00Z which appears to be a Thursday/Friday game \u2014 still unlocked per the data, so the swap is valid now. Home Turf Clause adds a small nudge for the 49ers player, but the consensus arbitrage gap already does the work here.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-14T10:55:16.816503+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
