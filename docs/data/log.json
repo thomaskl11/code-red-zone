@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-16T04:41:33.704143+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "Scanning the roster for genuine need: QB is covered (Jayden Daniels starting, Cam Ward as a solid backup on the bench \u2014 single-QB league, no need for a third), RB has Barkley and Mason starting with Rodriguez as depth, WR has Burden and Samuel starting with Waddle benched, TE has Hockenson starting with Bowers in the flex and Waller as backup, K and D/ST are set. The highest arbitrage gaps are all QBs (Baker Mayfield at 43.5, Sanders at 38.4, McCarthy at 29.1) but QB is emphatically not a need here \u2014 we're already carrying two, which is a luxury in a single-QB format. No starters are on bye with no cover, no position is dangerously thin, and the IR slot is already full with Lamar Jackson. The only potential cleanup move would pair a marginal add with dropping Mack Hollins (low production, benched, WR67) or Darren Waller (questionable, low avg), but the available free agents at WR and RB don't offer a meaningful upgrade worth spending waiver priority on. Sitting tight this week is the right call \u2014 no real need fires, and burning priority on a marginal add is worse than holding it.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-15T15:57:12.491746+00:00",
     "kind": "lineup",
     "headline": "Start Deebo Samuel Sr. over Jaylen Waddle",
