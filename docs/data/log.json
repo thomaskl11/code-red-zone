@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-18T01:05:36.036265+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Four of the five flagged players needed a look: Bowers (QUESTIONABLE) is still the better play over Hockenson (also QUESTIONABLE) by both projection and season average \u2014 Bowers is a proven TE1, Hockenson has averaged under 7 points all year, so this swap fires on a real edge, not a coin flip. Boswell is QUESTIONABLE but still projects 9.65 with a 9.31 season avg and there's no K on the bench to replace him, so he stays. Deebo Samuel is ACTIVE with a strong 10.23 projection and 10.12 avg \u2014 no issue there. Darren Waller is DOUBTFUL and projects 0.0, but he's on the bench already so no action needed. No other bench player clears the bar to unseat a starter this week.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": [
+        "Brock Bowers over T.J. Hockenson (must move a bench player into a starting slot)"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-16T04:41:33.704143+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
