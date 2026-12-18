@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-18T16:09:13.470892+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "Lamar Jackson is already in the IR slot (ir_slot_open is false, and he's listed in the IR lineup_slot), so there's no free roster spot to exploit there. Looking at genuine positional need: QB is covered by Jayden Daniels (starter, protected) with Cam Ward as a healthy, high-performing backup \u2014 no QB need in a single-QB league. RB has Barkley, Mason, and Rodriguez Jr. on bench; WR has Luther Burden and Deebo Samuel starting with Waddle and Hollins in reserve; TE has Hockenson starting and Bowers plus Waller on bench. The roster is reasonably full with no open spots and no drop that makes sense \u2014 Mack Hollins (avg 5.57, WR67) is the weakest droppable player, but the best available adds are either QBs (no need) or RBs like Raheim Sanders (avg 4.46, RB62) who don't clearly upgrade over what's already rostered. No move clears the arbitrage bar against a genuine positional need this week.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-18T01:05:36.036265+00:00",
     "kind": "lineup",
     "headline": "No lineup changes needed",
