@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-19T00:59:05.064563+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Let's run through the flags: Deebo Samuel is locked (game already started), so no action there regardless of his QUESTIONABLE tag. Brock Bowers is ACTIVE with an 8.61 projection and an 11.7 avg \u2014 he's earning his RB/WR/TE slot, no issue. Chris Boswell is QUESTIONABLE but there's no kicker on the bench to replace him with, so he holds. T.J. Hockenson is QUESTIONABLE at 6.32 projected vs. Bowers already in the flex \u2014 no eligible TE swap available on the bench (Darren Waller is DOUBTFUL with a 0.0 projection, essentially out). Cam Ward on the bench projects nearly identically to Jayden Daniels (18.09 vs. 18.89) but this league runs single QB with no superflex, so a second QB is a bench luxury by design \u2014 no slot to put him in. No bye-week emergencies, no locks being touched, no actionable edges to act on. The lineup is clean; sit tight and let it ride.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-18T16:09:13.470892+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
