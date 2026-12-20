@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-20T19:25:54.214621+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Both changed players \u2014 Boswell (OUT) and Waller (OUT) \u2014 are already locked, so no move is possible in either direction regardless of status. Boswell is locked in the K slot scoring zero, which is painful, but locked is locked. Every other starter either has a solid projection, is locked in place, or both. Bowers (8.62 projected, 11.7 avg) is already in the flex, Hockenson is QUESTIONABLE but his game hasn't kicked yet \u2014 his projection (6.32) doesn't offer a clear bench upgrade since no unlocked TE on the bench projects better. No actionable arbitrage gap fires among the unlocked players, and no bye replacements are needed. Sitting tight this check.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-20T16:00:12.864161+00:00",
     "kind": "lineup",
     "headline": "Start Cam Ward over Jayden Daniels",
