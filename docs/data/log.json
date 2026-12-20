@@ -1,5 +1,20 @@
 [
   {
+    "timestamp": "2026-12-20T16:00:12.864161+00:00",
+    "kind": "lineup",
+    "headline": "Start Cam Ward over Jayden Daniels",
+    "reasoning": "Saquon Barkley was the changed player \u2014 he's locked and QUESTIONABLE, nothing we can do there. The only real actionable gap this week is Chris Boswell's 0.0 projection with a QUESTIONABLE tag, which is a flashing warning sign, but with no bench kicker available, we're stuck. Bowers in the flex over Hockenson at TE is the right arrangement and already in place (11.7 avg vs. 6.77 is not close). On the QB spot, Ward and Daniels are essentially tied on projections and season averages \u2014 the Home Turf Clause fires hard for Jayden Daniels (Washington Commanders = Northern Virginia = home base), so Daniels keeps the QB1 slot and Ward stays on the bench where he belongs.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": [
+        "Brock Bowers over T.J. Hockenson (must move a bench player into a starting slot)",
+        "Chris Boswell over Chris Boswell (must move a bench player into a starting slot)"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-19T00:59:05.064563+00:00",
     "kind": "lineup",
     "headline": "No lineup changes needed",
