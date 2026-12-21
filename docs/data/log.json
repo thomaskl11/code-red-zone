@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-21T02:26:23.533133+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Every player flagged in changed_since_last_check is T.J. Hockenson, who moved to ACTIVE \u2014 good news, but he's already locked in at TE and there's no unlocked bench TE to swap in anyway, so no action needed there. Scanning the full roster: every starter is locked (games have already kicked off or are in progress), and the only unlocked player is Mack Hollins on the bench, who projects just 4.38 points with a 5.57 avg \u2014 nowhere near enough to displace anyone. Chris Boswell is OUT and locked, which is painful but unfixable at this point since his slot is also locked. No swaps available or warranted.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-20T22:59:36.621111+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
