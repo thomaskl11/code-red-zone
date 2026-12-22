@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-22T17:27:39.754313+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "The IR slot is already full (Lamar Jackson is correctly parked there), there are no open roster spots, and the top free agents by arbitrage gap are all QBs \u2014 but this is a single-QB league with Cam Ward locked in as a healthy, high-scoring starter whose bye has already passed, so that raw gap number is noise, not signal. Looking at actual positional need: RB has Barkley (questionable but projecting 10.8) and Jordan Mason as starters, with Chris Rodriguez Jr. as bench depth \u2014 thin but functional. WR has Luther Burden III and Deebo Samuel (questionable) starting, with Jaylen Waddle and Mack Hollins benched. TE has Hockenson starting and Brock Bowers in the flex. No starter is on bye without cover, and the available non-QB free agents (Ted Hurst III at WR, Samaje Perine at RB) don't represent a clear upgrade over what's already rostered \u2014 their arbitrage gaps are modest and their actual production doesn't beat the incumbents. No move is the right call here; there's no genuine positional need that the waiver pool addresses at a real signal level.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-22T03:06:11.121950+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
