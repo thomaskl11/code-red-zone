@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-25T17:10:48.665535+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "Scanning the roster for genuine need: QB is covered (Cam Ward is the starter, Jayden Daniels is a capable protected bench QB, and Lamar Jackson already occupies the IR slot \u2014 ir_slot_open is false and Saquon Barkley is locked/on IR in his lineup slot), RB is thin but the available RBs with positive arbitrage gaps (Tank Bigsby at 17.1) have very low season averages (3.94 ppg) that don't project as real starters, WR has Deebo Samuel as a QUESTIONABLE concern but Waddle and Hollins are bench depth and no strong WR with a real arbitrage edge is available, and TE is adequately filled by Hockenson and Bowers. The top free agents by gap are all QBs (Shedeur Sanders 34.5, J.J. McCarthy 34.0, Justin Herbert 28.3), but adding a third QB in a single-QB league with a healthy starter and a protected bench QB is exactly the trap the strategy warns against \u2014 the big numbers don't override actual roster need. With open_roster_spots at 0, any add requires a drop, and there's no compelling add/drop combination that genuinely improves this roster without sacrificing real value. Sitting on hands this week \u2014 the right move is no move.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-25T01:58:54.650425+00:00",
     "kind": "lineup",
     "headline": "No lineup changes needed",
