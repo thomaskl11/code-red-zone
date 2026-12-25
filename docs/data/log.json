@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-25T01:58:54.650425+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Let me work through this carefully inside the reasoning field. Changed players: Saquon Barkley (now IR, locked=true \u2014 can't be moved regardless, slot is stuck), Chris Boswell (ACTIVE, starting, looks fine at 9.59 projected vs 9.31 avg), Darren Waller (QUESTIONABLE, projected 0.0, on bench \u2014 no action needed since he's already benched). Now checking all starters: QB \u2014 Cam Ward 20.84 projected, 16.19 avg, ACTIVE. Bench QB is Jayden Daniels 13.68 projected, 15.58 avg. Ward projects higher AND averages higher, no swap. RB1 \u2014 Saquon Barkley is locked=true and on IR. Since locked, cannot be moved. This is unfortunate but no action is possible. RB2 \u2014 Jordan Mason 7.17 projected, 7.13 avg, ACTIVE. Bench RBs: Chris Rodriguez Jr. 1.55 projected, 6.19 avg \u2014 worse. No swap. WR1 \u2014 Luther Burden III 8.62 projected, 8.85 avg, ACTIVE, CHI (home turf team). Fine. WR2 \u2014 Deebo Samuel Sr. QUESTIONABLE, 8.43 projected, 9.66 avg. Bench WRs: Jaylen Waddle 6.41 projected 5.58 avg, Mack Hollins 5.75 projected 5.33 avg. Even with the QUESTIONABLE tag, Samuel's projection (8.43) and avg (9.66) beat both bench options convincingly \u2014 no swap justified. TE \u2014 T.J. Hockenson 6.40 projected, 6.95 avg, ACTIVE. RB/WR/TE flex \u2014 Brock Bowers 11.1 projected, 11.63 avg, ACTIVE, excellent. D/ST \u2014 Vikings 7.53 projected, 9.79 avg, ACTIVE. K \u2014 Boswell ACTIVE, 9.59 projected, 9.31 avg. No actionable swaps exist this week \u2014 Barkley's IR/locked situation is tragic but immovable, and no other starter is clearly beaten by a bench option.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": []
+    }
+  },
+  {
     "timestamp": "2026-12-22T17:27:39.754313+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
