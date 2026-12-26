@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-26T01:56:21.434801+00:00",
+    "kind": "lineup",
+    "headline": "Start Mack Hollins over Deebo Samuel Sr.",
+    "reasoning": "Three status changes to triage: Deebo Samuel is OUT and must come out of the WR slot \u2014 that's not a close call, it's a required replacement. Waddle is the other WR on the bench but he's already locked, so Mack Hollins (5.74 proj, active, unlocked) is the only eligible swap available, and 5.74 beats 0 every time. Boswell is QUESTIONABLE but still projects 9.59 with a strong season average (9.31 avg) \u2014 that's a producer worth keeping in; no better K option exists anyway. Darren Waller is DOUBTFUL on the bench with 0 projected and already wasn't starting, so no action needed there. The QB slot is an interesting note: Cam Ward (20.84 proj, 16.19 avg) is the clear starter, but Jayden Daniels (13.68 proj, 15.58 avg) is sitting on the bench \u2014 in a single-QB league that's just fine depth, no swap warranted. Saquon Barkley is locked on IR, nothing to do there.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": [
+        "Jaylen Waddle over Deebo Samuel Sr. (a player involved is locked (game already started))"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-25T17:10:48.665535+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
