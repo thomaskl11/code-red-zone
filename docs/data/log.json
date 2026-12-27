@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-27T17:18:07.671926+00:00",
+    "kind": "lineup",
+    "headline": "No lineup changes needed",
+    "reasoning": "Walking through the changed players first: Darren Waller is now OUT and was already on the bench with 0 projected \u2014 no action needed there. Chris Boswell's status changed but he's still ACTIVE at 9.59 projected and 9.31 avg, so he holds his K slot fine. Saquon Barkley is on IR and locked, so he can't be moved regardless. The real problem spot is the WR2 slot: Mack Hollins is starting at 5.74 projected with a thin 5.33 season average, and the only unlocked bench option at WR is Deebo Samuel (OUT, 0 proj) \u2014 Jaylen Waddle would be the upgrade but he's already locked. No valid, unlocked, healthy bench WR exists to replace Hollins, so reluctantly he stays. No swaps can be made this week.",
+    "meta": {
+      "swap_count": 0,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": [
+        "Jaylen Waddle over Mack Hollins (a player involved is locked (game already started))"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-26T01:56:21.434801+00:00",
     "kind": "lineup",
     "headline": "Start Mack Hollins over Deebo Samuel Sr.",
