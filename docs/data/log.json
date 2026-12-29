@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-29T17:48:07.643730+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "The IR slot is already full (Lamar Jackson is in it), Saquon Barkley is on IR in a normal roster slot but ir_slot_open is false so he can't move there for free, and open_roster_spots is 0 \u2014 meaning any add requires a drop. Scanning for genuine positional need: QB is covered by Cam Ward (15.68 avg) with Jayden Daniels as a healthy backup; WR has Luther Burden III starting and Deebo Samuel/Jaylen Waddle as bench depth; RB has Jordan Mason starting with Chris Rodriguez Jr. in reserve; TE has Hockenson starting with Brock Bowers as the elite flex. The highest-gap free agents are all QBs (J.J. McCarthy is DOUBTFUL, Shedeur Sanders is a low-volume starter), and single-QB league rules say don't chase a third QB when the starter is healthy and the bye has passed. No position is thin enough to justify dropping a real contributor \u2014 Mack Hollins is the weakest link but the WR corps isn't broken, and no available WR shows a compelling enough arbitrage gap to force the issue. No move is correct here.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2026-12-29T04:09:35.609152+00:00",
     "kind": "lineup",
     "headline": "No lineup changes -- nothing new since last check",
