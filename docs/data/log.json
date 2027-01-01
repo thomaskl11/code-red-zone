@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2027-01-01T02:19:16.563292+00:00",
+    "kind": "lineup",
+    "headline": "Start Deebo Samuel Sr. over Mack Hollins",
+    "reasoning": "Two forced or clear moves this week. Saquon is on IR with zero projected points \u2014 that's a mandatory bench to OP swap, and Jayden Daniels (13.15 projection, 15.41 average, Washington Commander) is the obvious fill for that flex-OP slot. On the WR side, the status changes flagged Deebo Samuel and Mack Hollins: Deebo is QUESTIONABLE but his 9.82 projection and 9.66 season average dwarf Hollins' 4.6/4.85 numbers \u2014 that's a real arbitrage gap, not a close call, and the 49ers home-turf nod seals it. Boswell stays \u2014 he's QUESTIONABLE at K but projects 8.97 with no bench kicker to challenge him.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": [
+        "Jayden Daniels over Saquon Barkley (Jayden Daniels is not eligible for the RB slot)"
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-29T17:48:07.643730+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
