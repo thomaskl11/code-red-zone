@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2027-01-01T18:04:12.309167+00:00",
+    "kind": "waiver",
+    "headline": "No waiver move this week",
+    "reasoning": "The IR slot is already full (Lamar Jackson occupies it), Saquon Barkley is on IR in a normal roster slot but ir_slot_open is false so we can't free that spot, and open_roster_spots is 0 \u2014 any add requires a drop. Scanning real positional needs: QB is fine with Cam Ward starting and Jayden Daniels as a protected backup; WR has Luther Burden III as a solid starter but Mack Hollins (4.85 avg) is the weak link there; RB has Jordan Mason starting and Chris Rodriguez Jr. benchside. The highest-gap FA at WR is Ryan Flournoy (gap 8.5, avg 4.83) \u2014 that's not a meaningful upgrade over Hollins and both are fringe-level. Dropping Rodriguez Jr. for an RB upgrade is the cleanest path, but available RBs like Audric Estime (QUESTIONABLE, gap 5.2) are marginal improvements at best, and the arbitrage signal isn't compelling enough to pull the trigger on a roster churn that doesn't meaningfully change the team's ceiling this week.",
+    "meta": {
+      "rule_applied": "none"
+    }
+  },
+  {
     "timestamp": "2027-01-01T02:19:16.563292+00:00",
     "kind": "lineup",
     "headline": "Start Deebo Samuel Sr. over Mack Hollins",
