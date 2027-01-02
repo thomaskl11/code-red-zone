@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2027-01-02T02:21:23.072608+00:00",
+    "kind": "lineup",
+    "headline": "Start Jaylen Waddle over Mack Hollins",
+    "reasoning": "Three players changed status: Boswell is still ACTIVE and starting fine, Darren Waller (OUT, bench) stays on bench \u2014 no action needed there. Deebo Samuel is OUT on the bench \u2014 already not starting, no swap required. The real problems are Saquon Barkley (IR, projects 0, holds an RB slot) and Mack Hollins (weak projection, weak season average). For Barkley's RB slot: the only eligible bench RBs are Chris Rodriguez Jr. (1.22 projected, 5.77 avg) \u2014 he's the only move available, and while it's a downgrade from a healthy Barkley, a warm body beats zero. For Hollins vs. Waddle at WR: Waddle projects higher and has produced more per game this season \u2014 Consensus Arbitrage fires clearly here. Jayden Daniels sits on the bench projecting 13.15 points (avg 15.41) while Cam Ward starts at 13.55 (avg 15.68) \u2014 those are essentially identical, Ward holds the slot, no swap warranted. Home Turf Clause smiles at Daniels but Arbitrage shows no real gap, so it stays quiet.",
+    "meta": {
+      "swap_count": 1,
+      "bye_starters": [],
+      "bye_backstop_swaps": 0,
+      "rejected_swaps": [
+        "Jayden Daniels over Saquon Barkley (Jayden Daniels is not eligible for the RB slot)"
+      ]
+    }
+  },
+  {
     "timestamp": "2027-01-01T18:04:12.309167+00:00",
     "kind": "waiver",
     "headline": "No waiver move this week",
